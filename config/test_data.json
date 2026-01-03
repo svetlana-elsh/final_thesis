@@ -1,0 +1,12 @@
+{
+  "search_queries": {
+    "exact_title": "Назад в будущее",
+    "partial_title": "в будущее",
+    "typo_title": "Назид в будущее",
+    "series_title": "Маша и Медведь",
+    "non_existent": "12345абвгд",
+    "cyrillic": "гамбит",
+    "latin": "gambit",
+    "with_numbers": "2012"
+  }
+}

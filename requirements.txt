@@ -1,0 +1,17 @@
+# Для тестирования
+pytest~=9.0.1
+
+# Для качества кода
+flake8~=7.3.0
+
+# Версия Selenium
+selenium==4.38.0
+
+python-dotenv==1.2.1
+
+# Библиотека Requests
+requests==2.32.5
+
+allure-pytest==2.15.2
+
+webdriver-manager
